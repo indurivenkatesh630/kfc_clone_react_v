@@ -1,0 +1,316 @@
+body{
+  overflow-x: hidden;
+}
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+#header-div1{
+  width: 100%;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid lightslategray;
+}
+#set-loc-but{
+  margin-left: 10px;
+  background-color: black;
+  height: 30px;
+  border-radius: 30px;
+  color: white;
+}
+#loc-icon{
+  color: red;
+  margin-left: -20px;
+  padding-left: 10px;
+}
+#header-div2{
+  width: 100%;
+  height: 100px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: row;
+  position: sticky;
+    
+
+}
+#kfc-img{
+  position: relative;
+  right: 80px;
+     cursor: pointer;
+
+}
+#menu{
+   position: relative;
+   right: 230px;
+}
+#deals{
+   position: relative;
+   right: 390px;
+}
+#sign-but{
+  position: relative;
+   left: 260px;
+   border: none;
+   background-color: white;
+   cursor: pointer;
+}
+#kfc-bucket{
+   position: relative;
+   left: 70px;
+   bottom: 10px;
+      cursor: pointer;
+
+}
+#navi-tag{
+  width: 100%;
+  height: 70px;
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: sticky;
+}
+#nav-h1{
+  font-size: 17px;
+  font-weight: bold;
+  letter-spacing: -1.5px;
+}
+#nav-but{
+  width: 150px;
+  height: 40px;
+  border-radius: 20px;
+  background-color: red;
+  color: white;
+  margin-left: 15px;
+}
+#parent-div{
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120px 5% 50px;
+  gap: 30px;
+}
+#div1-main-dish-img{
+  width: min(600px, 90%);
+}
+.layout-container{
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  overflow: hidden;
+}
+.left-section{
+  flex: 1.5;
+  max-width: 600px;
+}
+.right-section{
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+.image-card{
+  display: flex;
+  flex-direction: column;
+}
+.grid-img{
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  overflow: hidden;
+}
+.small-images-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 10px;
+  width: 100%;
+  margin-top: 10px;
+}
+.small-images-grid .small-card:nth-child(1) .grid-img,
+.small-images-grid .small-card:nth-child(2) .grid-img{
+  height: calc(100% - 10px);
+}
+.small-images-grid .small-card:nth-child(1),
+.small-images-grid .small-card:nth-child(2){
+  margin-top: 10px;
+}
+.small-images-grid .small-card:nth-child(3){
+  grid-column: 1;
+  grid-row: 2;
+}
+.small-card{
+  flex: 1;
+}
+.wide-card{
+  grid-column: 1 / -1;
+  width: 300px;
+  margin: 0 auto;
+}
+.beverage-card{
+  flex: 0.5;
+  margin: 0 auto;
+}
+.small-box{
+  width: 100%;
+  font-size: 12px;
+  padding: 10px;
+}
+.epic-box{
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.wide-card .grid-img{
+  width: 900px;
+  height: 200px;
+  aspect-ratio: unset;
+}
+.bottom-container{
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 30px;
+  justify-content: center;
+}
+.beverage-bottom{
+  margin-top: -50px;
+}
+.beverage-bottom .grid-img{
+  width: 295px;
+  height: 200px;
+  aspect-ratio: unset;
+}
+.view-menu{
+  margin-left: -10px;
+  margin-top: -50px;
+}
+.view-menu .name-box{
+  width: 900px;
+}
+.menu-heading{
+  font-size: 28px;
+  font-weight: 900;
+  font-family: 'Arial Black', Arial, sans-serif;
+  text-align: left;
+  margin-bottom: 20px;
+  color: #333;
+  width: 100%;
+  max-width: 1250px;
+  align-self: flex-start;
+  margin-left: calc((100% - 1200px) / 2);
+}
+.name-box{
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.order-card { 
+  width: 300px; 
+  height: 450px; 
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  padding: 0px; 
+  border: 1px solid #ddd; 
+  border-radius: 10px; 
+  margin: 0px auto; 
+  overflow: hidden;
+}
+.food-image { 
+  width: 300px; 
+  height: 200px; 
+  object-fit: cover; 
+  margin: 0px 0; 
+}
+.content-section {
+  background-color: #f5f5f5;
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+.order-card h1 { 
+  font-size: 16px; 
+  text-align: center; 
+  margin-top: 10px;
+  font-weight: 900;
+  font-family: 'Arial Black', Arial, sans-serif;
+}
+.order-card p { 
+  font-size: 14px; 
+  text-align: center; 
+  margin: 5px 0; 
+}
+.apply-btn { 
+  background:black; 
+  color: white; 
+  border: none; 
+  padding: 15px 40px; 
+  border-radius: 40px; 
+  margin-top: 50px; 
+  cursor: pointer; 
+  font-size: 16px;
+}
+.cards-container { 
+  display: flex; 
+  gap: 20px; 
+  justify-content: center; 
+  flex-wrap: wrap; 
+  margin: 20px auto; 
+}
+.carousel-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px auto;
+}
+.carousel-btn {
+  background: #e4002b;
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 2px 4px rgba(255,255,255,0.3);
+}
+.carousel-btn:hover {
+  background: #c8001f;
+}
+footer{
+  width: 100%;
+  height: 500px;
+  color: white;
+  background-color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+
+#kfc-img-foot{
+  width: 50px;
+}
